@@ -1,0 +1,136 @@
+<main class="ov">
+
+  <!-- Hero -->
+  <section class="ov-hero">
+    <div class="ov-glow ov-glow-a"></div>
+    <div class="ov-glow ov-glow-b"></div>
+    <div class="container ov-hero-inner crm-hero-inner">
+      <div class="ov-hero-copy" data-aos="fade-up" data-aos-duration="900">
+        <span class="ov-tag"><i class="fas fa-handshake"></i> <bdi>SAWAED CRM</bdi></span>
+        <h1 class="ov-hero-title">{{ 'Crm.Hero.Title' | translate }}</h1>
+        <p class="ov-hero-sub">{{ 'Crm.Hero.Subtitle' | translate }}</p>
+        <div class="ov-hero-actions">
+          <a class="ov-btn ov-btn-primary" [href]="'mailto:' + contactEmail + '?subject=SAWAED%20CRM'">
+            <i class="fas fa-paper-plane"></i> {{ 'Crm.Hero.Primary' | translate }}
+          </a>
+          <button type="button" class="ov-btn ov-btn-ghost" (click)="scroll('features')">
+            {{ 'Crm.Hero.Secondary' | translate }} <i class="fas fa-arrow-down"></i>
+          </button>
+        </div>
+        <ul class="ov-chips">
+          <li *ngFor="let c of chips"><i class="fas fa-check-circle"></i> {{ c }}</li>
+        </ul>
+      </div>
+      <!-- Drawn preview of the deal board -->
+      <div class="crm-window" dir="ltr" aria-hidden="true" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="crm-window-bar"><span></span><span></span><span></span><b>Deals</b></div>
+        <div class="crm-board">
+          <div *ngFor="let col of board" class="crm-col" [class.crm-col-won]="col.won">
+            <div class="crm-col-head">{{ col.stage }} <em>{{ col.deals.length }}</em></div>
+            <div *ngFor="let d of col.deals" class="crm-deal">
+              <strong>{{ d.name }}</strong>
+              <span>{{ d.value }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who it serves -->
+  <section class="ov-section">
+    <div class="container">
+      <h2 class="ov-title" data-aos="fade-up">{{ 'Crm.Audience.Title' | translate }}</h2>
+      <div class="ov-personas crm-personas">
+        <div *ngFor="let p of personas; let i = index" class="ov-persona"
+             data-aos="fade-up" data-aos-duration="700" [attr.data-aos-delay]="i * 80">
+          <div class="ov-persona-icon"><i [class]="p.icon"></i></div>
+          <h3>{{ p.title }}</h3>
+          <ul>
+            <li *ngFor="let item of p.items">{{ item }}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spotlights: projects + follow-up -->
+  <section *ngFor="let s of spotlights; let odd = odd" class="ov-section ov-spot" [class.ov-spot-flip]="odd">
+    <div class="container ov-spot-inner">
+      <div class="ov-spot-copy" data-aos="fade-up" data-aos-duration="900">
+        <span class="ov-tag"><i class="fas fa-star"></i> {{ 'Crm.Spotlight.Tag' | translate }}</span>
+        <h2 class="ov-spot-title"><i [class]="s.icon"></i> {{ s.title }}</h2>
+        <p class="ov-lead">{{ s.text }}</p>
+        <ul class="ov-spot-points">
+          <li *ngFor="let pt of s.points">{{ pt }}</li>
+        </ul>
+      </div>
+      <div class="ov-spot-visual" data-aos="fade-up" data-aos-duration="900">
+        <div class="crm-window crm-window-sm" dir="ltr" aria-hidden="true" [ngSwitch]="s.id">
+          <ng-container *ngSwitchCase="'projects'">
+            <div class="crm-window-bar"><span></span><span></span><span></span><b>Projects</b></div>
+            <div *ngFor="let p of projects" class="crm-row">
+              <span class="crm-row-icon">{{ p.code }}</span>
+              <strong>{{ p.name }}</strong>
+              <em>{{ p.role }}</em>
+            </div>
+          </ng-container>
+          <ng-container *ngSwitchCase="'followup'">
+            <div class="crm-window-bar"><span></span><span></span><span></span><b>My day</b></div>
+            <div *ngFor="let t of tasks" class="crm-row">
+              <span class="crm-row-icon"><i [class]="t.icon"></i></span>
+              <strong>{{ t.title }}</strong>
+              <em><i class="fas fa-bell"></i> {{ t.time }}</em>
+            </div>
+          </ng-container>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature grid -->
+  <section class="ov-section" id="features">
+    <div class="container">
+      <h2 class="ov-title" data-aos="fade-up">{{ 'Crm.Features.Title' | translate }}</h2>
+      <p class="ov-subtitle" data-aos="fade-up">{{ 'Crm.Features.Lead' | translate }}</p>
+      <div class="ov-features">
+        <div *ngFor="let f of features; let i = index" class="ov-feature"
+             data-aos="fade-up" data-aos-duration="700" [attr.data-aos-delay]="(i % 4) * 80">
+          <div class="ov-feature-icon"><i [class]="f.icon"></i></div>
+          <h3>{{ f.title }}</h3>
+          <p>{{ f.text }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security and permissions -->
+  <section class="ov-section">
+    <div class="container">
+      <div class="ov-control crm-control" data-aos="fade-up" data-aos-duration="900">
+        <div class="ov-control-copy">
+          <h2 class="ov-spot-title"><i class="fas fa-shield-alt"></i> {{ 'Crm.Control.Title' | translate }}</h2>
+          <p class="ov-lead">{{ 'Crm.Control.Text' | translate }}</p>
+          <ul class="ov-chips">
+            <li *ngFor="let pt of controlPoints"><i class="fas fa-lock"></i> {{ pt }}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to action -->
+  <section class="ov-section">
+    <div class="container">
+      <div class="ov-cta" data-aos="zoom-in" data-aos-duration="800">
+        <h2>{{ 'Crm.Cta.Title' | translate }}</h2>
+        <p>{{ 'Crm.Cta.Text' | translate }}</p>
+        <a class="ov-btn ov-btn-primary" [href]="'mailto:' + contactEmail + '?subject=SAWAED%20CRM'">
+          <i class="fas fa-envelope"></i> {{ 'Crm.Cta.Button' | translate }}
+        </a>
+        <a class="ov-cta-email" [href]="'mailto:' + contactEmail">{{ contactEmail }}</a>
+      </div>
+    </div>
+  </section>
+
+</main>

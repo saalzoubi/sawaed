@@ -11,6 +11,7 @@ import { ProductComponent } from './product/product.component';
 import { TranslateHttpLoader } from '@ngx-translate/http-loader';
 import { RouterModule } from '@angular/router';
 import { SchoolPromoComponent } from './school-promo/school-promo.component';
+import { CrmPromoComponent } from './crm-promo/crm-promo.component';
 
 export function HttpLoaderFactory(http: HttpClient){
   return new TranslateHttpLoader(http, './assets/i18n/', '.json');
@@ -25,6 +26,7 @@ export function HttpLoaderFactory(http: HttpClient){
     ProductComponent,
     ContactComponent,
     SchoolPromoComponent,
+    CrmPromoComponent,
   ],
   imports: [
     CommonModule,

@@ -24,5 +24,18 @@
       "description": "تطبيق مدرسي ذكي باسم مدرستك يجمع الطالب وولي الأمر والمعلم والإدارة: الحضور والغياب، الواجبات، النقل المدرسي، الأقساط، الرزنامة، وشبكة اجتماعية تعليمية آمنة.",
       "locale": "ar_JO"
     }
+  },
+  "crm": {
+    "path": "/product/crm",
+    "en": {
+      "title": "SAWAED CRM | Customer Relationship Management by Sawaed Elm",
+      "description": "SAWAED CRM is a web CRM for growing teams: accounts and contacts, a visual deal pipeline, communication log, tasks with email reminders, calendar, reports and role-based permissions.",
+      "locale": "en_US"
+    },
+    "ar": {
+      "title": "SAWAED CRM | نظام سواعد العلم لإدارة علاقات العملاء",
+      "description": "نظام SAWAED CRM من سواعد العلم لإدارة علاقات العملاء عبر الويب: العملاء وجهات الاتصال، مسار الصفقات، سجل التواصل، المهام والتذكيرات، التقويم، التقارير والصلاحيات.",
+      "locale": "ar_JO"
+    }
   }
 }

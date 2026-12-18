@@ -24,6 +24,10 @@
         <a ngbNavLink [routerLink]="languageService.localize('/product/school')"> <span
           class="underline nav-text"> {{ "Header.Item4" | translate }}</span></a>
       </li>
+      <li ngbNavItem>
+        <a ngbNavLink [routerLink]="languageService.localize('/product/crm')"> <span
+          class="underline nav-text"> {{ "Header.Item5" | translate }}</span></a>
+      </li>
       <li>
         <a class="language-toggle" (click)="toggleLanguage()">
           <span *ngIf='languageFormControl.value == "en"'>English</span>
@@ -59,6 +63,11 @@
             <li>
               <a [routerLink]="languageService.localize('/product/school')" (click)="responsiveMenuVisible = false">
                 {{ "Header.Item4" | translate }}
+              </a>
+            </li>
+            <li>
+              <a [routerLink]="languageService.localize('/product/crm')" (click)="responsiveMenuVisible = false">
+                {{ "Header.Item5" | translate }}
               </a>
             </li>
             <li>

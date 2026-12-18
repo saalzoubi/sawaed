@@ -1,0 +1,21 @@
+<section class="section promo-section" id="crm">
+  <div class="container">
+    <a class="promo" [routerLink]="languageService.localize('/product/crm')" data-aos="fade-up" data-aos-duration="800">
+      <div class="promo-copy">
+        <span class="promo-tag"><i class="fas fa-handshake"></i> {{ "Home.CrmPromo.Tag" | translate }}</span>
+        <h3 class="promo-title"><bdi>SAWAED CRM</bdi></h3>
+        <p class="promo-text">{{ "Home.CrmPromo.Text" | translate }}</p>
+        <span class="promo-btn">
+          {{ "Home.CrmPromo.Button" | translate }}
+          <i class="fas" [class.fa-arrow-right]="languageService.textDirection !== 'rtl'" [class.fa-arrow-left]="languageService.textDirection === 'rtl'"></i>
+        </span>
+      </div>
+      <div class="crm-funnel" dir="ltr" aria-hidden="true">
+        <div *ngFor="let s of stages" class="crm-funnel-row">
+          <span>{{ s.name }}</span>
+          <div><i [style.width.%]="s.width"></i></div>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>

@@ -6,6 +6,7 @@ import { AppComponent } from './app.component';
 import { HomeModule } from './components/home/home.module';
 import { GeneralModule } from './components/general/general.module';
 import { SchoolModule } from './components/school/school.module';
+import { CrmModule } from './components/crm/crm.module';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 // import { AnimateOnScrollModule } from 'ng2-animate-on-scroll';
 import { ServiceWorkerModule } from '@angular/service-worker';
@@ -35,6 +36,7 @@ export function HttpLoaderFactory(http: HttpClient) {
     HomeModule,
     GeneralModule,
     SchoolModule,
+    CrmModule,
 
     // AnimateOnScrollModule.forRoot(),
     BrowserModule,

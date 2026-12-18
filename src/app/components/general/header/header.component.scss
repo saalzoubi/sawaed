@@ -53,7 +53,7 @@
         background-color: $LightNavy;
         height: 100%;
         position: relative;
-        right: -625px;
+        right: -80vw;
         margin-left: auto;
         font-family: $CodeFont;
         box-shadow: rgba(2, 12, 27, 0.7) -10px 0px 30px -15px;
@@ -198,13 +198,13 @@
     }
 }
 
-@media (max-width: 827px) {
+@media (max-width: 991px) {
     nav .nav {
         display: none;
     }
 }
 
-@media (min-width: 827px) {
+@media (min-width: 992px) {
     .menu-wrapper,
     .menu-responsive {
         display: none;
