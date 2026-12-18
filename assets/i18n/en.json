@@ -1634,5 +1634,129 @@
   "Home.SchoolPromo.Tag": "Our flagship product",
   "Home.SchoolPromo.Title": "Sawaed Elm School Platform",
   "Home.SchoolPromo.Text": "A smart app with your school's name that connects students, parents, teachers and administration — powered by AI.",
-  "Home.SchoolPromo.Button": "Discover the platform"
+  "Home.SchoolPromo.Button": "Discover the platform",
+
+  "Header.Item5": "SAWAED CRM",
+  "Home.CrmPromo.Tag": "For sales and client teams",
+  "Home.CrmPromo.Text": "Keep every client, deal and follow-up in one place, from the first call to the signed contract.",
+  "Home.CrmPromo.Button": "Discover the CRM",
+  "Crm.Hero.Title": "Every client, deal and follow-up in one place",
+  "Crm.Hero.Subtitle": "SAWAED CRM gives your team one shared workspace to manage clients, move deals forward and never miss a follow-up, with clear reports for management.",
+  "Crm.Hero.Primary": "Request a demo",
+  "Crm.Hero.Secondary": "Explore features",
+  "Crm.Hero.Chips": [
+    "Works in the browser",
+    "Visual deal pipeline",
+    "Email reminders",
+    "Role-based permissions"
+  ],
+  "Crm.Audience.Title": "Made for everyone who works with clients",
+  "Crm.Audience.Personas": [
+    {
+      "icon": "fas fa-user-tie",
+      "title": "Company management",
+      "items": [
+        "An overview of every project",
+        "Won value and overdue tasks",
+        "Users, roles and an audit log"
+      ]
+    },
+    {
+      "icon": "fas fa-project-diagram",
+      "title": "Project managers",
+      "items": [
+        "The whole team's pipeline",
+        "Assign deals and tasks",
+        "Reports by person and period"
+      ]
+    },
+    {
+      "icon": "fas fa-headset",
+      "title": "Sales representatives",
+      "items": [
+        "Today's tasks in one list",
+        "Their own deals and clients",
+        "The full history before every call"
+      ]
+    }
+  ],
+  "Crm.Spotlight.Tag": "Highlight",
+  "Crm.Spotlights": [
+    {
+      "id": "projects",
+      "icon": "fas fa-layer-group",
+      "title": "A separate workspace for each project",
+      "text": "Run several products or business lines in one company account. Each project has its own clients, deals, tasks and reports.",
+      "points": [
+        "Employees see only the projects they belong to",
+        "A different role for the same person in each project",
+        "A company overview compares all projects"
+      ]
+    },
+    {
+      "id": "followup",
+      "icon": "fas fa-bell",
+      "title": "Follow-ups that don't get forgotten",
+      "text": "Schedule calls, meetings and demos, and the assigned person gets an email reminder before each one.",
+      "points": [
+        "“My day” gathers today's and overdue tasks",
+        "Drag tasks on the calendar to reschedule",
+        "Meeting reminders include a calendar invitation"
+      ]
+    }
+  ],
+  "Crm.Features.Title": "Key features",
+  "Crm.Features.Lead": "What your team needs from the first contact to the closed deal.",
+  "Crm.FeatureList": [
+    {
+      "icon": "fas fa-building",
+      "title": "Accounts & contacts",
+      "text": "Client organizations and their people, with warnings when a record looks like a duplicate."
+    },
+    {
+      "icon": "fas fa-columns",
+      "title": "Deal pipeline",
+      "text": "Drag deals between stages on a board, and adapt the stages to each project."
+    },
+    {
+      "icon": "fas fa-comments",
+      "title": "Communication log",
+      "text": "Record calls, emails, WhatsApp messages and meetings on the client's timeline."
+    },
+    {
+      "icon": "fas fa-tasks",
+      "title": "Tasks & reminders",
+      "text": "Follow-ups with a priority, an assignee and email reminders."
+    },
+    {
+      "icon": "fas fa-calendar-alt",
+      "title": "Calendar",
+      "text": "Tasks, meetings and demos for you or your project in one view."
+    },
+    {
+      "icon": "fas fa-chart-line",
+      "title": "Reports & dashboards",
+      "text": "Pipeline, won and lost deals, growth and team activity for any period."
+    },
+    {
+      "icon": "fas fa-coins",
+      "title": "Multiple currencies",
+      "text": "Deals in different currencies, each with its own totals."
+    },
+    {
+      "icon": "fas fa-file-csv",
+      "title": "CSV export",
+      "text": "Export lists and reports, ready to open in Excel."
+    }
+  ],
+  "Crm.Control.Title": "Your data stays under your control",
+  "Crm.Control.Text": "Each company's data is kept separate from every other company's. Inside your company, you decide who can see, edit or delete each type of record.",
+  "Crm.Control.Points": [
+    "Separate data for each company",
+    "Custom roles and permissions",
+    "Audit log of changes"
+  ],
+  "Crm.Cta.Title": "Ready to organize your client work?",
+  "Crm.Cta.Text": "Contact us for a demo and we'll show you how SAWAED CRM fits the way your team works.",
+  "Crm.Cta.Button": "Contact us"
 }
