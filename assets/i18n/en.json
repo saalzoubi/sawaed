@@ -1,8 +1,9 @@
 {
+  "Header.Home": "Home",
   "Header.Item1": "About Us",
   "Header.Item2": "Our Services",
   "Header.Item3": "Contact Us",
-  "Header.Item4": "Our Products",
+  "Header.Products": "Our Products",
 
   "Banner.name": "Sawaed Elm Technologies",
   "Banner.jobTitle": "Together, We Build the Future",
@@ -16,11 +17,6 @@
 
   "OtherProjects.Title": "Our Services",
   "OtherProjects.Projects": [
-    {
-      "Title": "NFC Card System",
-      "Description": "Smart NFC-enabled cards that give users instant access to your published media, social profiles, contact information, and photos with a simple tap or QR code scan.",
-      "icon": "fas fa-id-card"
-    },
     {
       "Title": "Software & Mobile App Development",
       "Description": "We build robust backend systems, user-friendly frontends, and seamless mobile applications tailored to your business needs.",
