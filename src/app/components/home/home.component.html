@@ -1,9 +1,16 @@
 <main>
   <app-banner></app-banner>
-  <app-about></app-about>
+  <section class="section products" id="products">
+    <div class="container">
+      <h3 class="section-title" data-aos="fade-up">
+        <span class="n-section-title">01.</span> {{ "Header.Products" | translate }}
+      </h3>
+    </div>
+    <app-school-promo></app-school-promo>
+    <app-crm-promo></app-crm-promo>
+  </section>
   <app-more-proyects></app-more-proyects>
-  <app-school-promo></app-school-promo>
-  <app-crm-promo></app-crm-promo>
+  <app-about></app-about>
   <!-- <app-product></app-product> -->
   <app-contact></app-contact>
 </main>

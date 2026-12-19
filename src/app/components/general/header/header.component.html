@@ -1,24 +1,12 @@
 <nav [@animateMenu] class="navbar main-navbar on-top" [class.nav-shadow]='this.pageYPosition>0'>
   <div class="container">
-    <a class="navbar-brand text-light" [routerLink]="languageService.homeUrl()">
+    <a class="navbar-brand text-light" [routerLink]="languageService.homeUrl()" (click)="goHome()">
       <img src='assets/images/logo.png' width='100'/>
     </a>
     <ul ngbNav #nav="ngbNav" class="menu-ul">
       <li ngbNavItem>
-        <a ngbNavLink (click)='scroll("about")'><span
-          class="underline nav-text"> {{ "Header.Item1" | translate }}</span></a>
-        <ng-template ngbNavContent>First content</ng-template>
-      </li>
-      <li ngbNavItem>
-        <a ngbNavLink (click)='scroll("services")'> <span
-          class="underline nav-text"> {{ "Header.Item2" | translate }}</span></a>
-        <ng-template ngbNavContent>Second content</ng-template>
-      </li>
-
-      <li ngbNavItem>
-        <a ngbNavLink (click)='scroll("contact")'> <span
-          class="underline nav-text"> {{ "Header.Item3" | translate }}</span></a>
-        <ng-template ngbNavContent>Third content</ng-template>
+        <a ngbNavLink [routerLink]="languageService.homeUrl()" (click)="goHome()"> <span
+          class="underline nav-text"><i class="fas fa-home"></i> {{ "Header.Home" | translate }}</span></a>
       </li>
       <li ngbNavItem>
         <a ngbNavLink [routerLink]="languageService.localize('/product/school')"> <span
@@ -27,6 +15,21 @@
       <li ngbNavItem>
         <a ngbNavLink [routerLink]="languageService.localize('/product/crm')"> <span
           class="underline nav-text"> {{ "Header.Item5" | translate }}</span></a>
+      </li>
+      <li ngbNavItem>
+        <a ngbNavLink (click)='scroll("services")'> <span
+          class="underline nav-text"> {{ "Header.Item2" | translate }}</span></a>
+        <ng-template ngbNavContent>Second content</ng-template>
+      </li>
+      <li ngbNavItem>
+        <a ngbNavLink (click)='scroll("about")'><span
+          class="underline nav-text"> {{ "Header.Item1" | translate }}</span></a>
+        <ng-template ngbNavContent>First content</ng-template>
+      </li>
+      <li ngbNavItem>
+        <a ngbNavLink (click)='scroll("contact")'> <span
+          class="underline nav-text"> {{ "Header.Item3" | translate }}</span></a>
+        <ng-template ngbNavContent>Third content</ng-template>
       </li>
       <li>
         <a class="language-toggle" (click)="toggleLanguage()">
@@ -46,18 +49,8 @@
         <nav>
           <ol>
             <li>
-              <a (click)='scroll("about")'>
-                {{ "Header.Item1" | translate }}
-              </a>
-            </li>
-            <li>
-              <a (click)='scroll("services")'>
-                {{ "Header.Item2" | translate }}
-              </a>
-            </li>
-            <li>
-              <a (click)='scroll("contact")'>
-                {{ "Header.Item3" | translate }}
+              <a [routerLink]="languageService.homeUrl()" (click)="goHome()">
+                <i class="fas fa-home"></i> {{ "Header.Home" | translate }}
               </a>
             </li>
             <li>
@@ -68,6 +61,21 @@
             <li>
               <a [routerLink]="languageService.localize('/product/crm')" (click)="responsiveMenuVisible = false">
                 {{ "Header.Item5" | translate }}
+              </a>
+            </li>
+            <li>
+              <a (click)='scroll("services")'>
+                {{ "Header.Item2" | translate }}
+              </a>
+            </li>
+            <li>
+              <a (click)='scroll("about")'>
+                {{ "Header.Item1" | translate }}
+              </a>
+            </li>
+            <li>
+              <a (click)='scroll("contact")'>
+                {{ "Header.Item3" | translate }}
               </a>
             </li>
             <li>

@@ -50,6 +50,12 @@ export class HeaderComponent implements OnInit {
       }
     });
   }
+  // routerLink does the navigation; this also covers being on the home page already.
+  goHome(): void {
+    this.analytics.trackNavClick('home');
+    this.responsiveMenuVisible = false;
+    window.scrollTo(0, 0);
+  }
   // tslint:disable-next-line:typedef
   scroll(el) {
     this.analytics.trackNavClick(el);

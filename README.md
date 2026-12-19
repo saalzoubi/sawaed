@@ -10,9 +10,6 @@ Our team combines innovation, precision, and technical expertise to deliver cust
 
 ## Our Services
 
-### 🎯 NFC Card System
-Smart NFC-enabled cards that allow users to instantly access your published media, social profiles, contact information, and images with a simple tap or QR code scan. Perfect for seamless digital networking and information sharing.
-
 ### 💻 Software Development & Mobile Applications
 We build robust server-side systems, intuitive front-end interfaces, and seamless mobile applications tailored to your business needs, using the latest technologies and best practices.
 

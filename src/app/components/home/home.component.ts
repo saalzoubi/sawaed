@@ -9,7 +9,7 @@ import { AnalyticsService } from 'src/app/services/analytics/analytics.service';
 export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
 
   private sectionObservers: IntersectionObserver[] = [];
-  private readonly trackedSections = ['about', 'services', 'product', 'contact'];
+  private readonly trackedSections = ['products', 'services', 'about', 'contact'];
 
   constructor(private analytics: AnalyticsService) {}
 
