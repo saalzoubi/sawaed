@@ -73,11 +73,13 @@
       <h2 class="ov-title" data-aos="fade-up">{{ 'SchoolOverview.Features.Title' | translate }}</h2>
       <p class="ov-subtitle" data-aos="fade-up">{{ 'SchoolOverview.Features.Lead' | translate }}</p>
       <div class="ov-features">
-        <div *ngFor="let f of features; let i = index" class="ov-feature"
-             data-aos="fade-up" data-aos-duration="700" [attr.data-aos-delay]="(i % 4) * 80">
+        <div *ngFor="let f of features" class="ov-feature"
+             data-aos="fade-up" data-aos-duration="700">
           <div class="ov-feature-icon"><i [class]="f.icon"></i></div>
           <h3>{{ f.title }}</h3>
-          <p>{{ f.text }}</p>
+          <ul>
+            <li *ngFor="let item of f.items"><strong>{{ item.title }}</strong> {{ item.text }}</li>
+          </ul>
         </div>
       </div>
     </div>

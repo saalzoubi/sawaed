@@ -1,4 +1,4 @@
-# Sawaed Elm — School Mobile Platform
+# Sawaed Elm — School Platform
 
 > **Connecting Schools. Empowering Families. Inspiring Students.**
 
@@ -6,152 +6,156 @@
 
 ---
 
-## The All-in-One School Mobile Platform
+## The All-in-One School Platform
 
-Sawaed Elm is a comprehensive mobile platform designed for modern schools. It brings students, parents, teachers, administrators, and support staff into a single connected experience — available on Android, iOS, and Web.
+Sawaed Elm connects students, parents, teachers, administrators, and drivers in one place: a mobile app for Android and iOS, and a web app for the browser. Both work with the same data, accounts, and permissions.
 
-From daily attendance and assignments to real-time bus tracking and AI-powered tutoring, Sawaed Elm replaces scattered tools and manual processes with one unified, beautifully designed app that every member of the school community can use with confidence.
+From daily attendance and assignments to live bus tracking, school finances, and an AI assistant, it replaces scattered tools and paperwork with one system that carries the school's own name and identity.
 
 ---
 
 ## Built for Every Member of the School Community
 
 ### For Students
-Stay on top of every assignment, exam, and deadline. Chat with classmates, submit work directly from your phone, check your bus status, and get instant help from **Sawaed** — your personal AI study assistant — available anytime, in your own language.
+See assignments, exams, and events in one calendar. Submit work from the phone, read the teacher's feedback, follow the school bus, take part in the school's social feed, and ask **Sawaed**, the AI assistant, for help.
 
 ### For Parents
-Always know what's happening with your child. View attendance records the moment they are marked, track bus location and drop-off status, review payment plans, and follow your child's academic progress — all from one app. Managing multiple children? Switch between them with a single tap.
+Follow every child from one account: attendance, assignments, exams, fees, and the bus. Submit leave requests, tell the driver when a child will not ride today, and message the school directly.
 
 ### For Teachers
-Manage your entire workload from your phone. Create assignments and exams targeted to individual students, sections, or full grades. Mark attendance with one tap, review submissions, assign grades, and communicate directly with students and parents — without switching between apps.
+Create assignments and exams for the sections they teach. Mark attendance for the class, review and grade submissions, and see who has not submitted yet.
 
 ### For School Administrators
-Full visibility and control over every aspect of school operations. Manage users and roles, approve registrations, oversee finance and payments, monitor transportation, and broadcast announcements — all with fine-grained permission control so every staff member sees exactly what they need.
+Manage users, roles, courses, fees, the school budget, salaries, and transportation. Reports and analytics show how the school is doing, and permissions decide exactly what each employee can see and do.
 
 ### For Drivers and Transport Staff
-A clear, organised journey screen shows every student in drop-off order, highlights absent students instantly, and lets you notify families the moment their child steps off the bus. Start journeys, record status updates, and send urgent alerts — all from the driver's dedicated view.
+A clear trip screen lists students in order. Start the trip, mark who boarded and who arrived, share the bus location, and send an urgent alert when something goes wrong.
 
 ---
 
-## Core Features
+## Features
 
-### Academic Management
-- **Assignments & Exams** — Create homework, assignments, and exams targeted to individual students, sections, or full grades. Set deadlines, receive submissions, and give feedback with grades — all in one flow.
-- **Week Plans** — Teachers can publish structured weekly lesson plans aligned to the school calendar and working days.
-- **Auto-Close Control** — Toggle whether assignments automatically close at the deadline or remain open until manually closed by the teacher.
-- **File Submissions** — Students submit text answers, files, or external links. Supported file size is configurable by school.
+### Assignments & Exams
+- **Assignments by section** — with attachments, a due date, and maximum points.
+- **Drafts and publishing** — prepare an assignment, publish it when ready, and close it by hand or automatically after the due date.
+- **Digital submission** — students send notes, photos, and videos. A teacher can require an image, several images, or a video.
+- **Review and grading** — see every student's status, open submissions, and give a grade and feedback.
+- **Assignment reports** — submission rates and teacher activity for any period.
+- **Exams** — create exams that appear in the calendar of the students concerned.
+- **Teaching scope** — teachers work only with the courses and sections assigned to them.
 
----
+### Attendance & Leave
+- **Class attendance** — mark a whole section on one sheet.
+- **Clear statuses** — attended, absent, sick, hours of leave, vacation, and holiday.
+- **Leave requests** — students, parents, and employees submit requests, and reviewers approve or reject them.
+- **Automatic update** — approved leave is written to the attendance record, skipping weekends and holidays.
+- **Attendance reports** — for the whole school, a grade, a section, or a staff role.
 
-### Smart Social Feed
-- **Posts, Reels & Polls** — Share updates, short video reels, and interactive polls with the school community. Target content by role or open it to everyone.
-- **User Statuses** — Post a 24-hour status that your school community can follow in real time.
-- **Reactions & Comments** — React with emoji, comment, and reply — familiar social interactions in a safe, school-controlled environment.
-- **Privacy by Design** — All content is scoped within the school. Nothing is visible outside the platform.
+### Student Fees & Payments
+- **Fee plans** — yearly plans divided into installments, for chosen grades and sections.
+- **Payment tracking** — installments show as pending, partially paid, paid, overdue, or waived.
+- **Payment approval** — a payment is recorded with its method and counts only after an authorised employee approves it.
+- **Family view** — parents and students see what is due, what is paid, and the payment history.
+- **Late payers** — a list of the students with the most overdue installments.
+- **Blocked students** — mark students with overdue fees as blocked, one at a time or all at once.
+- **Waivers** — forgive an installment when the school decides to.
+- **Payment history** — every status change of a payment is kept.
 
----
+### School Budget & Finance
+- **Yearly budget** — set an amount for each category and compare it with what has been spent, with a clear warning when it goes over.
+- **Expenses** — record bus fuel and oil, maintenance, electricity, rent, supplies, and more, with supplier and invoice number. The school adds and renames its own categories.
+- **Salaries** — set each employee's monthly salary, record the whole month as paid in one step, and add bonuses or deductions.
+- **Other income** — record donations, government support, facility rental, and sales of books and uniforms, each by its source.
+- **Financial reports** — weekly, monthly, and yearly income, spending, and balance, compared with the previous period. The web app exports them for Excel.
+- **Flexible financial year** — January to December, or the school's own months, such as August to June.
+- **Salary privacy** — only employees with a salary permission see salaries. For everyone else, reports leave them out and say so.
 
-### Direct Messaging
-- **One-to-One Chat** — Private messages between any two users in the school. Teachers message parents, students message teachers, drivers message staff — directly and securely.
-- **Smart Notifications** — If a message is unread for more than 5 minutes, an automatic reminder is sent to ensure nothing falls through the cracks.
-- **Silent Alerts** — When the app is open but the chat is in the background, a silent notification updates the badge count without interrupting the user.
+### Transportation
+- **Fleet management** — buses, plates, capacity, status, and drivers.
+- **Trip planning** — trips with a bus, a driver, and students in order. The system checks that the bus has enough seats.
+- **Repeating trips** — daily, working days, weekly, or on chosen dates.
+- **Driver screen** — mark students as boarded, arrived, or absent.
+- **Live tracking** — families follow their child's bus while it is on a trip.
+- **Live bus map (web)** — all buses on one map. Click a bus to see its trip, speed, driver, and phone number.
+- **Student homes map (web)** — a heat map of where students live, with counts for north, south, east, and west of the school, to help plan routes. It shows no student names.
+- **Not riding today** — a parent can report that a child will not use the bus, and the driver is told.
+- **Alerts for families** — a notification when the bus is approaching and when the student has arrived.
+- **Urgent alerts** — the driver reports a breakdown, accident, or delay to the school and the families on that trip.
 
----
+### Social Network for the School
+- **Posts, reels, polls, and 24-hour statuses** — with photos and videos.
+- **Reactions and comments** — six reactions, comments, and replies.
+- **Choose the audience** — the whole school, staff, students and parents, a grade, or a section. Users may also share a post with other schools on the Sawaed Elm network.
+- **Profiles and viewers** — user profiles, and a list of who viewed a post or status.
+- **Moderation** — school administrators can remove posts and comments.
 
-### Real-Time Notifications
-- **Instant Delivery** — Push notifications reach the right people the moment something happens: a student is marked absent, an assignment is published, a payment is overdue, or a bus journey starts.
-- **Smart Scheduling** — Exam reminders go out 3 days, 2 days, and 24 hours before. Assignment reminders follow a 24h → 12h → 1h countdown.
-- **Targeted Broadcasts** — Send notifications to specific roles, grades, grade sections, or individual users.
-- **Notification History** — Every user has a personal notification inbox with read/unread tracking and category filters.
+### Messaging
+- **Private conversations** between members of the school, with a directory to find people.
+- **Message status** — sent, delivered, and read.
+- **Unread counters** and a notification for each new message.
 
----
+### Notifications
+- **Push notifications** on the phone for new messages, new posts, and transportation events.
+- **Notification inbox** — with read and unread items.
+- **Personal preferences** — each user chooses which types to receive.
 
-### Attendance & Leave Management
-- **One-Tap Marking** — Teachers mark attendance for their class in seconds. The system auto-marks holidays and approved leave days automatically.
-- **Instant Parent Alerts** — Parents and authorised staff are notified immediately when a student is marked absent or late.
-- **Leave Requests** — Students and employees submit leave requests through the app. Reviewers approve or reject with a single tap, and the calendar and attendance records update automatically.
-- **Attendance Reports** — Detailed per-student reports with summary statistics, attendance rate percentages, and CSV/PDF export.
+### School Calendar
+- **One calendar** for assignments, exams, trips, holidays, school events, and the user's own leave.
+- **Events** — authorised staff add school events, exams, and holidays.
 
----
+### Sawaed AI Assistant
+**Sawaed** (سواعد) answers from the school's real data, and only what the user is allowed to see.
 
-### Finance & Payment Tracking
-- **Payment Plans** — Schools configure yearly, term-based, or monthly instalment plans with custom amounts, due dates, and currencies.
-- **Instalment Tracking** — Every payment is recorded manually by authorised staff. Parents see real-time payment status for their children — paid, pending, partially paid, or overdue.
-- **Automatic Reminders** — Reminder notifications are sent to parents automatically before each instalment due date (configurable in advance).
-- **Journey Fee Plans** — Transportation fees are managed through the same system as school fees, with separate tracking per category.
-- **Finance Reports** — School-wide collection summaries, per-student sorted reports, overdue lists, and bulk reminder tools — all with permission-gated access.
+- **Ask in your own words** — "How many days was my son absent?", "Which assignments are due this week?", "Which installments are still unpaid?"
+- **Knows the family** — a parent can ask about any linked child by name.
+- **Takes action after confirmation** — submits a leave request, and creates, updates, or deletes assignments and exams for teachers. It always asks before changing anything.
+- **Specialised helpers** — a study planner and an academic advisor.
+- **Voice** — speak to Sawaed and listen to the reply.
+- **App guide** — explains how to do things in the app.
+- **Saved conversations** — continue where you left off.
+- **Arabic and English** — replies in the language of the question.
 
----
+### Analytics & Reports
+- **Student analytics** — assignments, attendance, transportation, and social activity for a chosen period.
+- **Staff analytics** — the same for any employee or role.
+- **School reports** — attendance, fees, and the most active teachers.
+- **Personal dashboard** — each user starts with what matters for their role.
 
-### Transportation Management
-- **Bus Fleet Management** — Manage the school's full bus fleet with bus numbers, vehicle IDs, and driver assignments.
-- **Journey Planning** — Create pick-up and drop-off journeys, assign buses, drivers, and monitoring staff, and add students from any grade.
-- **Recurring Journeys** — Set journeys to repeat daily, on working days only, weekly, or on specific dates — no manual entry required.
-- **Driver App Experience** — Drivers see students in their arranged drop-off order, with absent students visually highlighted. Mark students as boarded, dropped off, or not boarded with a single tap.
-- **Family Notifications** — Parents receive a push notification the moment their child is dropped off. If a student does not board, the parent and school staff are notified immediately.
-- **Urgent Alerts** — Drivers can broadcast an emergency alert to all affected families and staff instantly — for breakdowns, accidents, or unexpected delays.
-- **Bus Info for Families** — Students and parents see the bus number, driver name, mobile number, and journey status directly in the app.
+### Users, Roles & Permissions
+- **Student, parent, and employee accounts** — with parents linked to their children.
+- **Registration requests** — new users register and the school approves them.
+- **Roles defined by the school** — teacher, driver, accountant, supervisor, or any other.
+- **More than 100 permissions** — granted to a role, or directly to one person.
+- **Student enrolment** — change grade and section, and promote students to the next year.
+- **Name and birth date changes** — applied only after approval.
+- **Courses** — manage courses, grades, and sections, and assign teachers to them.
 
----
-
-### School Calendar & Holidays
-- **Smart Weekend Configuration** — Schools configure which days of the week are weekends (e.g., Friday–Saturday or Saturday–Sunday). The system applies this across the entire academic year automatically.
-- **Holiday Management** — Add public holidays and school closures one by one, or define a recurring rule (e.g., "mark every Friday as a public holiday for the 2025–2026 year") and let the system generate all the dates.
-- **School Events** — Create and publish school events — sports days, open days, exam weeks — visible to selected roles or the full school community.
-- **Integrated Calendar** — Every user sees a personalised calendar combining their assignments, exams, approved leave, journey events, holidays, and school events in one view.
-
----
-
-### Sawaed — Your AI Study Companion
-
-Meet **Sawaed** (سواعد), the platform's built-in AI assistant. Sawaed is not a generic chatbot — it is a personalised learning companion that knows who it is talking to.
-
-- **Personalised from the first message** — Sawaed is given the user's name, age, grade, preferred language, and family context before the conversation even begins. A parent sees a helpful co-parenting assistant; a student sees a patient tutor; a teacher sees a knowledgeable colleague.
-- **Speaks your language** — Sawaed responds in Arabic, English, or French, in a tone and vocabulary matched to the user's age and role.
-- **Voice support** — Users can speak to Sawaed and listen to its responses read aloud, making it accessible for young students and users on the go.
-- **App guide built in** — Sawaed knows how to use the app. Ask "how do I submit my assignment?" or "where can I see my child's attendance?" and get an instant, accurate answer.
-- **Full conversation history** — Every session is saved. Users can browse past conversations, start fresh sessions, and pick up where they left off.
-- **Always free** — Sawaed is powered by permanently free AI models, ensuring no hidden costs for schools.
-
----
-
-### User & Role Management
-- **Fully Dynamic Roles** — There are no fixed system roles. Schools define their own roles (Teacher, Supervisor, Driver, Finance Officer, etc.) and assign any combination of permissions to each.
-- **Granular Permissions** — Over 60 specific permission codes control exactly what each user can see and do — from viewing only student records, to approving leave, to managing the entire school.
-- **Per-User Overrides** — Individual permissions can be granted to any user on top of their role, for flexible edge cases without creating a new role.
-- **Registration Approval Flow** — New users register through social login (Google / Apple) and are placed in a pending queue. Administrators review and approve or reject each registration with one tap.
-- **Employee + Parent in One Account** — A teacher who is also a parent of an enrolled student needs only one account. Their role governs school operations access; their family links govern parental access. No duplicate accounts, no confusion.
-
----
-
-### Dashboard & Insights
-- **Personalised Dashboard** — Every user sees a dashboard tailored to their role and permissions. Students see assignments and their calendar. Parents see their children's performance and payments. Admins see school-wide statistics.
-- **Student Performance Charts** — Grade trends, assignment completion rates, and subject-by-subject analysis visualised clearly for students, parents, and academic supervisors.
-- **Finance Overview Charts** — School-wide collection rate, monthly collection trends, and overdue breakdowns — all in real time for authorised finance staff.
-- **Multi-Child View** — Parents with more than one enrolled child switch between children with one tap, with all dashboards updating instantly.
-
----
+### Made for Each School
+- **The school's own app** — its name, logo, and colours on mobile and web.
+- **Modules on demand** — turn social, messaging, attendance, finance, transportation, the calendar, or the AI assistant on or off for the school.
+- **Languages** — Arabic with a full right-to-left layout and English everywhere, and French in the mobile app.
+- **Light and dark themes.**
 
 ### Security & Privacy
-- **School-Scoped Data** — Every piece of data is strictly isolated to the school it belongs to. No data is ever shared across schools.
-- **Social Login Only** — Authentication is handled entirely through Google and Apple — no passwords to store, no credential leaks.
-- **End-to-End Audit Trail** — Every create, update, and delete action is recorded in an immutable audit log with full before/after snapshots. Nothing is hidden.
-- **Soft Delete Everywhere** — Data is never permanently erased. Deleted records are retained for compliance and historical accuracy.
-- **Encryption** — All data is encrypted in transit (TLS 1.2+) and at rest (AES-256).
-- **Force Update & Maintenance Mode** — Schools can require users to update to the latest app version and enable maintenance mode with a custom message — no code release required.
+- **Separate school data** — every record belongs to one school, and other schools cannot reach it. The only exception is a social post that its author chooses to share with the network.
+- **Sign in with Google** — the platform stores no passwords.
+- **Permissions checked on the server** — not only hidden in the app.
+- **Change history** — financial and assignment changes are recorded with who made them and when.
+- **Recoverable deletion** — most deleted records are hidden rather than erased.
 
 ---
 
-### Localisation
-Sawaed Elm is built for international schools from day one.
+## Where Each Feature Works
 
-| Language | Layout |
-|---|---|
-| English | LTR |
-| Arabic | RTL — full right-to-left layout including navigation, feeds, and buttons |
-| French | LTR |
-
-Users set their preferred language individually. The app — including Sawaed AI responses — adapts to their choice instantly.
+| | Android & iOS app | Web app |
+|---|---|---|
+| Daily use for students, parents, and staff | Yes | Yes |
+| Control panel, fees, and school budget | Yes | Yes |
+| Following a child's bus | Yes | Yes |
+| Map of all buses, and student homes map | — | Yes |
+| Financial report export for Excel | — | Yes |
+| Push notifications | Yes | — (shown inside the web app) |
+| Languages | Arabic, English, French | Arabic, English |
 
 ---
 
@@ -159,14 +163,15 @@ Users set their preferred language individually. The app — including Sawaed AI
 
 | Challenge Schools Face | How Sawaed Elm Solves It |
 |---|---|
-| Parents don't know what's happening at school | Real-time notifications, attendance alerts, and live bus tracking keep parents in the loop instantly |
-| Homework and assignments get lost | Digital assignment management with deadline tracking, auto-reminders, and file submissions |
-| Attendance is tracked on paper | One-tap digital marking with automatic leave integration and instant parent notifications |
-| Payments are tracked in spreadsheets | Structured instalment plans with automatic reminders and finance reports |
-| Communication is scattered across WhatsApp groups | A single, school-controlled messaging and social platform |
-| Transportation incidents go unreported | Driver alerts, drop-off confirmations, and emergency notifications in real time |
-| Staff have to use many different tools | One app, one login, for every role in the school |
-| Students need tutoring outside school hours | Sawaed AI is available 24/7, personalised to each student's age and grade |
+| Parents don't know what's happening at school | Attendance, assignments, fees, and the bus in one app |
+| Homework gets lost | Digital assignments with due dates, submissions, and grading |
+| Attendance is tracked on paper | One sheet per class, linked to approved leave |
+| Fees are tracked in spreadsheets | Installment plans, payment approval, and a late payers list |
+| The school's spending is hard to follow | Budget, expenses, salaries, and income in one place, with weekly, monthly, and yearly reports |
+| Communication is scattered across WhatsApp groups | Private messaging and a social feed that the school controls |
+| Nobody knows where the bus is | Live tracking, arrival notifications, and urgent alerts |
+| Bus routes are planned by guesswork | A heat map of where students live |
+| Staff use many different tools | One account, with access that fits each role |
 
 ---
 
@@ -174,15 +179,14 @@ Users set their preferred language individually. The app — including Sawaed AI
 
 **Sawaed Elm** (سواعد علم) means *"Arms of Knowledge"* — a name that reflects our belief that technology should be in service of education, not the other way around.
 
-We build tools that make schools run better, parents feel closer to their children's education, and students feel supported at every step of their journey.
-
-Our platform is designed for the needs of schools in the Arab world and beyond — with deep support for Arabic, full RTL layouts, region-aware holiday configurations, and local payment practices built in from day one.
+Our platform is designed for schools in the Arab world and beyond, with Arabic and right-to-left layouts built in from day one.
 
 ---
 
 ## Contact
 
 **Website:** [sawaedelm.com](https://sawaedelm.com)
+**Email:** sawaedelm@sawaedelm.com
 
 *Empowering every school. Supporting every family. Inspiring every student.*
 
