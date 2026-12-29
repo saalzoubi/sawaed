@@ -2,8 +2,6 @@
 
   <!-- Hero -->
   <section class="ov-hero">
-    <div class="ov-glow ov-glow-a"></div>
-    <div class="ov-glow ov-glow-b"></div>
     <div class="container ov-hero-inner">
       <div class="ov-hero-copy" data-aos="fade-up" data-aos-duration="900">
         <span class="ov-tag"><i class="fas fa-graduation-cap"></i> {{ 'SchoolOverview.Hero.Tag' | translate }}</span>
@@ -22,7 +20,7 @@
         </ul>
       </div>
       <div class="ov-hero-visual" data-aos="zoom-in" data-aos-duration="1000">
-        <div class="ov-phone">
+        <div class="ov-phone glass">
           <img [src]="heroShot" alt="Sawaed Elm school app" />
         </div>
         <div class="ov-float ov-float-a"><i class="fas fa-robot"></i> Sawaed AI</div>
@@ -36,7 +34,7 @@
     <div class="container">
       <h2 class="ov-title" data-aos="fade-up">{{ 'SchoolOverview.Audience.Title' | translate }}</h2>
       <div class="ov-personas">
-        <div *ngFor="let p of personas; let i = index" class="ov-persona"
+        <div *ngFor="let p of personas; let i = index" class="ov-persona glass"
              data-aos="fade-up" data-aos-duration="700" [attr.data-aos-delay]="i * 80">
           <div class="ov-persona-icon"><i [class]="p.icon"></i></div>
           <h3>{{ p.title }}</h3>
@@ -60,7 +58,7 @@
         </ul>
       </div>
       <div class="ov-spot-visual" data-aos="fade-up" data-aos-duration="900">
-        <div class="ov-phone ov-phone-sm" (click)="openShot(spotlightShots[s.id])">
+        <div class="ov-phone ov-phone-sm glass glass-tilt" (click)="openShot(spotlightShots[s.id])">
           <img [src]="spotlightShots[s.id]" [alt]="s.title" loading="lazy" />
         </div>
       </div>
@@ -73,7 +71,7 @@
       <h2 class="ov-title" data-aos="fade-up">{{ 'SchoolOverview.Features.Title' | translate }}</h2>
       <p class="ov-subtitle" data-aos="fade-up">{{ 'SchoolOverview.Features.Lead' | translate }}</p>
       <div class="ov-features">
-        <div *ngFor="let f of features" class="ov-feature"
+        <div *ngFor="let f of features" class="ov-feature glass"
              data-aos="fade-up" data-aos-duration="700">
           <div class="ov-feature-icon"><i [class]="f.icon"></i></div>
           <h3>{{ f.title }}</h3>
@@ -88,7 +86,7 @@
   <!-- Configurable modules -->
   <section class="ov-section">
     <div class="container">
-      <div class="ov-control" data-aos="fade-up" data-aos-duration="900">
+      <div class="ov-control glass" data-aos="fade-up" data-aos-duration="900">
         <div class="ov-control-copy">
           <h2 class="ov-spot-title"><i class="fas fa-sliders-h"></i> {{ 'SchoolOverview.Control.Title' | translate }}</h2>
           <p class="ov-lead">{{ 'SchoolOverview.Control.Text' | translate }}</p>
@@ -96,7 +94,7 @@
             <li *ngFor="let pt of controlPoints"><i class="fas fa-toggle-on"></i> {{ pt }}</li>
           </ul>
         </div>
-        <div class="ov-phone ov-phone-sm" (click)="openShot(controlShot)">
+        <div class="ov-phone ov-phone-sm glass glass-tilt" (click)="openShot(controlShot)">
           <img [src]="controlShot" alt="Feature flags" loading="lazy" />
         </div>
       </div>
@@ -109,7 +107,7 @@
       <h2 class="ov-title" data-aos="fade-up">{{ 'SchoolOverview.Gallery.Title' | translate }}</h2>
     </div>
     <div class="ov-gallery" data-aos="fade-up" data-aos-duration="900">
-      <button *ngFor="let shot of gallery" type="button" class="ov-gallery-item" (click)="openShot(shot)">
+      <button *ngFor="let shot of gallery" type="button" class="ov-gallery-item glass" (click)="openShot(shot)">
         <img [src]="shot" alt="" loading="lazy" />
       </button>
     </div>
@@ -118,7 +116,7 @@
   <!-- Call to action -->
   <section class="ov-section">
     <div class="container">
-      <div class="ov-cta" data-aos="zoom-in" data-aos-duration="800">
+      <div class="ov-cta glass" data-aos="zoom-in" data-aos-duration="800">
         <h2>{{ 'SchoolOverview.Cta.Title' | translate }}</h2>
         <p>{{ 'SchoolOverview.Cta.Text' | translate }}</p>
         <a class="ov-btn ov-btn-primary" [href]="'mailto:' + contactEmail">

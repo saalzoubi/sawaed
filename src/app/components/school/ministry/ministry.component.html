@@ -36,7 +36,7 @@
         <div class="ministry-toc" data-aos="fade-up" data-aos-duration="1000">
           <button *ngFor="let s of sections; let i = index"
                   type="button"
-                  class="ministry-toc-item"
+                  class="ministry-toc-item glass"
                   (click)="scroll(s.id)">
             <span class="ministry-toc-num">{{ sectionNumber(i) }}</span>
             <span class="ministry-toc-icon">{{ s.icon }}</span>
@@ -72,7 +72,7 @@
         </div>
 
         <div *ngIf="s.groups?.length" class="ministry-grid" data-aos="fade-up" data-aos-duration="1000">
-          <div *ngFor="let g of s.groups" class="school-card">
+          <div *ngFor="let g of s.groups" class="school-card glass">
             <h5 *ngIf="g.title" class="school-card-title">{{ g.title }}</h5>
             <ul class="school-card-list">
               <li *ngFor="let item of g.items">{{ item }}</li>
@@ -101,7 +101,7 @@
         </div>
 
         <div *ngIf="s.callouts?.length" class="ministry-grid" data-aos="fade-up" data-aos-duration="1000">
-          <div *ngFor="let c of s.callouts" class="ministry-callout">
+          <div *ngFor="let c of s.callouts" class="ministry-callout glass">
             <h5 class="school-card-title">{{ c.title }}</h5>
             <div *ngIf="c.figure" class="ministry-callout-figure">
               {{ c.figure }} <small>{{ c.figureNote }}</small>

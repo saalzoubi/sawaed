@@ -59,7 +59,7 @@
               <div *ngFor="let p of problems"
                    class="school-carousel-slide"
                    [style.flex]="'0 0 ' + (100 / problemsPerView) + '%'">
-                <div class="school-problem-card">
+                <div class="school-problem-card glass">
                   <h5 class="school-problem-card-title">{{ p.title }}</h5>
                   <p class="school-problem-card-desc">{{ p.problem }}</p>
                   <button class="main-btn school-problem-solve-btn"
@@ -92,7 +92,7 @@
 
   <!-- Problem Solution Modal -->
   <div class="school-modal-overlay" *ngIf="isModalOpen" (click)="closeProblemModal()">
-    <div class="school-modal" (click)="$event.stopPropagation()" data-aos="zoom-in" data-aos-duration="300">
+    <div class="school-modal glass" (click)="$event.stopPropagation()" data-aos="zoom-in" data-aos-duration="300">
       <button class="school-modal-close" (click)="closeProblemModal()" aria-label="Close">
         <i class="fas fa-times"></i>
       </button>
@@ -152,14 +152,14 @@
         </p>
 
         <div class="school-store-badges" data-aos="fade-up" data-aos-duration="1000">
-          <span class="school-store-badge">
+          <span class="school-store-badge glass">
             <i class="fab fa-apple"></i>
             <span class="school-store-badge-text">
               <small>{{ "School.Branding.DownloadAppStore" | translate }}</small>
               <strong>App Store</strong>
             </span>
           </span>
-          <span class="school-store-badge">
+          <span class="school-store-badge glass">
             <i class="fab fa-google-play"></i>
             <span class="school-store-badge-text">
               <small>{{ "School.Branding.DownloadGooglePlay" | translate }}</small>
@@ -170,7 +170,7 @@
 
         <div class="school-slides mt-4">
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Branding.AppStore.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Branding.AppStore.Item1" | translate }}</li>
@@ -180,7 +180,7 @@
             </div>
           </div>
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Branding.Verified.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Branding.Verified.Item1" | translate }}</li>
@@ -190,7 +190,7 @@
             </div>
           </div>
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Branding.Marketing.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Branding.Marketing.Item1" | translate }}</li>
@@ -200,7 +200,7 @@
             </div>
           </div>
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Branding.Data.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Branding.Data.Item1" | translate }}</li>
@@ -244,7 +244,7 @@
 
         <div class="school-slides mt-4">
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Social.Feed.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Social.Feed.Item1" | translate }}</li>
@@ -254,7 +254,7 @@
             </div>
           </div>
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Social.Stories.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Social.Stories.Item1" | translate }}</li>
@@ -264,7 +264,7 @@
             </div>
           </div>
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Social.Engagement.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Social.Engagement.Item1" | translate }}</li>
@@ -273,7 +273,7 @@
             </div>
           </div>
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Social.Targeting.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Social.Targeting.Item1" | translate }}</li>
@@ -283,7 +283,7 @@
             </div>
           </div>
           <div class="school-slide-item" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.Social.Safety.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.Social.Safety.Item1" | translate }}</li>
@@ -365,7 +365,7 @@
 
         <div class="row mt-4">
           <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.AI.Privacy.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.AI.Privacy.Item1" | translate }}</li>
@@ -375,7 +375,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.AI.Availability.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.AI.Availability.Item1" | translate }}</li>
@@ -414,7 +414,7 @@
 
         <div class="row mt-4">
           <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.FeatureFlags.HowItWorks.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.FeatureFlags.HowItWorks.Item1" | translate }}</li>
@@ -425,7 +425,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.FeatureFlags.Modules.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.FeatureFlags.Modules.Item1" | translate }}</li>
@@ -440,7 +440,7 @@
 
         <div class="row mt-4">
           <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.FeatureFlags.Benefits.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.FeatureFlags.Benefits.Item1" | translate }}</li>
@@ -450,7 +450,7 @@
             </div>
           </div>
           <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="1000">
-            <div class="school-card">
+            <div class="school-card glass">
               <h5 class="school-card-title">{{ "School.FeatureFlags.Control.Title" | translate }}</h5>
               <ul class="school-card-list">
                 <li>{{ "School.FeatureFlags.Control.Item1" | translate }}</li>
@@ -495,7 +495,7 @@
                class="school-slide-item school-catalog-col"
                data-aos="fade-up"
                data-aos-duration="1000">
-            <div class="school-card school-catalog-card">
+            <div class="school-card school-catalog-card glass">
               <span class="school-catalog-icon">{{ cat.icon }}</span>
               <h5 class="school-card-title">{{ cat.title }}</h5>
               <ul class="school-card-list">
@@ -551,7 +551,7 @@
                class="school-slide-item school-benefit-col"
                data-aos="fade-up"
                data-aos-duration="1000">
-            <div class="school-benefit">
+            <div class="school-benefit glass">
               <span class="school-benefit-icon">{{ b.icon }}</span>
               <h5 class="school-benefit-title">{{ b.title }}</h5>
               <p class="school-benefit-text">{{ b.text }}</p>

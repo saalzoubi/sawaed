@@ -23,21 +23,12 @@
   gap: 10px;
   width: 100%;
   padding: 12px 16px;
-  background: $LightNavy;
-  border: 1px solid rgba(26, 51, 86, 0.8);
   border-radius: 10px;
   color: $LightSlate;
   font-family: $MainFont;
   font-size: 15px;
   text-align: start;
   cursor: pointer;
-  transition: all 0.2s ease;
-
-  &:hover {
-    border-color: $Green;
-    color: $White;
-    transform: translateY(-2px);
-  }
 
   .ministry-toc-num {
     font-family: $CodeFont;
@@ -87,7 +78,7 @@
 .ministry-tag {
   padding: 8px 16px;
   border-radius: 50px;
-  background: $LightestNavy;
+  background: rgba(255, 255, 255, 0.09);
   border: 1px solid rgba(27, 206, 223, 0.25);
   color: $LightestSlate;
   font-size: 15px;
@@ -146,7 +137,7 @@
   margin: 0 10px 10px 0;
   padding: 12px 18px;
   border-radius: 18px 18px 18px 4px;
-  background: $LightestNavy;
+  background: rgba(255, 255, 255, 0.09);
   color: $LightestSlate;
   font-size: 15.5px;
 
@@ -160,8 +151,6 @@
 .ministry-callout {
   padding: 24px;
   border-radius: 12px;
-  background: $GreenOpacity;
-  border: 1px solid rgba(27, 206, 223, 0.25);
   border-inline-start: 3px solid $Green;
 
   .ministry-callout-text {
@@ -213,7 +202,7 @@
   }
 
   .ministry-shift-from {
-    background: $LightestNavy;
+    background: rgba(255, 255, 255, 0.09);
     color: $LightSlate;
 
     small {
@@ -241,7 +230,6 @@
 
 /* Vision */
 .ministry-vision {
-  background: linear-gradient(180deg, $Navy 0%, $LightNavy 100%);
 
   .ministry-vision-chain {
     margin-top: 8px;

@@ -1,9 +1,31 @@
 @import "./../../../../variables.scss";
 .main-navbar {
     height: 70px;
-    background: $Navy;
+    padding: 0;
     font-family: $CodeFont;
+    > .container { height: 100%; }
+    // The logo image has wide empty margins; let them spill out of the bar
+    .navbar-brand { padding: 0; margin-block: -20px; }
+    // The glass sits on a pseudo-element: backdrop-filter on the nav itself would
+    // trap the fixed mobile menu inside it.
+    &::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: 14px max(12px, calc(50% - 600px));
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.03) 55%, rgba(27, 206, 223, 0.07)),
+                  rgba(9, 22, 46, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 16px 40px -18px rgba(0, 0, 0, 0.7);
+      -webkit-backdrop-filter: blur(18px) saturate(170%);
+      backdrop-filter: blur(18px) saturate(170%);
+      transition: inset 0.25s ease;
+    }
+    &.nav-shadow::before { inset: 6px max(12px, calc(50% - 600px)); }
     .menu-ul{
+      align-items: center;
+      margin-bottom: 0;
       li{
         margin: 0px 13px;
       }
@@ -52,7 +74,10 @@
         -webkit-box-align: center;
         align-items: center;
         flex-direction: column;
-        background-color: $LightNavy;
+        background: linear-gradient(200deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.02) 50%), rgba(9, 22, 46, 0.72);
+        border-inline-start: 1px solid rgba(255, 255, 255, 0.2);
+        -webkit-backdrop-filter: blur(24px) saturate(160%);
+        backdrop-filter: blur(24px) saturate(160%);
         height: 100%;
         position: relative;
         right: -80vw;
@@ -184,10 +209,6 @@
 
 .nav-shadow {
     height: 70px;
-    background: rgba(6, 14, 30, 0.85) !important;
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    box-shadow: 0 10px 30px -10px rgba(2, 12, 27, 0.7);
     transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1) 0s;
 }
 

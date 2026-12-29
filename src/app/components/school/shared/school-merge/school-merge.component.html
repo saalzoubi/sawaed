@@ -1,6 +1,6 @@
 <div class="merge" [class.merge-single]="!partnerLogo">
   <div class="merge-stage">
-    <div class="merge-card" *ngIf="partnerLogo" data-aos="fade-up" data-aos-duration="800">
+    <div class="merge-card glass" *ngIf="partnerLogo" data-aos="fade-up" data-aos-duration="800">
       <div class="merge-logo">
         <span class="merge-ring"></span>
         <img [src]="partnerLogo" [alt]="partnerNameKey ? (partnerNameKey | translate) : ''" />
@@ -18,7 +18,7 @@
       <span class="merge-line merge-line-end"></span>
     </div>
 
-    <div class="merge-card merge-card-delayed" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+    <div class="merge-card merge-card-delayed glass" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
       <div class="merge-logo">
         <span class="merge-ring"></span>
         <img [src]="companyLogo" [alt]="companyNameKey | translate" />

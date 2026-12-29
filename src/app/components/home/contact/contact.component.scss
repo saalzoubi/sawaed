@@ -10,7 +10,9 @@
 
   .contact-inner {
     text-align: center;
-    max-width: 580px;
+    max-width: 680px;
+    padding: 64px clamp(20px, 5vw, 56px);
+    border-radius: 28px;
     margin: 0 auto;
   }
 
@@ -47,7 +49,7 @@
     background: transparent;
     color: $Green;
     border: 1.5px solid $Green;
-    border-radius: 6px;
+    border-radius: 14px;
     font-family: $CodeFont;
     font-size: 15px;
     text-decoration: none;
